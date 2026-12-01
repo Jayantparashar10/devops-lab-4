@@ -1,0 +1,8 @@
+{
+  "blue_version": "1.0.0",
+  "green_version": "2.3.0",
+  "traffic": {
+    "blue": 25,
+    "green": 75
+  }
+}
