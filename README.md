@@ -1,6 +1,6 @@
 devops-lab-4
 
-Rishav | Roll no. 2301730245
+Jayant Parashar | Roll no. 2301730250
 
 Advanced deployment experiments using a small Python app, Nginx, Redis and
 HashiCorp Vault. All host ports are bound to localhost. Python uses only its
